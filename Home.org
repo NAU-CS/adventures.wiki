@@ -3,4 +3,4 @@ residents to share local knowledge with newcomers!
 
 ** Activity calendars (one per academic year?)
 
-- [[file:AY2020-2021.org]]
+- [[AY2020-2021]]
