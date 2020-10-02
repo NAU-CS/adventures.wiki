@@ -1,6 +1,8 @@
 Welcome to the adventures wiki, a place for longtime Flagstaff
 residents to share local knowledge with newcomers!
 
+Another goal is to store email invitation messages that have been used in the past, to make it easier to write invitations in the future.
+
 ** Activity calendars (one per academic year?)
 
 - [[AY2020-2021]]
