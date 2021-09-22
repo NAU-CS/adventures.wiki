@@ -5,4 +5,5 @@ Another goal is to store email invitation messages that have been used in the pa
 
 ** Activity calendars (one per academic year?)
 
+- [[AY2021-2022]]
 - [[AY2020-2021]]
